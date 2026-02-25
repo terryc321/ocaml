@@ -1,0 +1,7 @@
+(executable
+ (public_name terminal)
+ (name main)
+ (flags :standard -cclib -lncurses)
+ (libraries ctypes-foreign ncurses))
+
+
